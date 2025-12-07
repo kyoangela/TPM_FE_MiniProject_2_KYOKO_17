@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Update Product - Fumart</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Spline+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="update.css">
+</head>
+
+<body>
+  <header class="top-header">
+    <h2 class="logo">Fumart <span>for seller</span></h2>
+    <div class="profile-circle"></div>
+  </header>
+
+  <div class="container">
+    <aside class="sidebar">
+      <nav class="menu-section">
+        <a class="nav-item">Dashboard</a>
+        <a class="nav-item active">Products</a>
+        <a class="nav-item">Orders</a>
+        <a class="nav-item">Settings</a>
+      </nav>
+
+      <div class="bottom-section">
+        <a class="nav-item">Help</a>
+        <a class="nav-item">Feedback</a>
+      </div>
+    </aside>
+
+    <main class="content">
+      <h1 class="page-title">Update Product</h1>
+
+      <form class="form-box" id="updateForm">
+
+        <div class="form-row">
+          <label>Product Name:</label>
+          <input type="text" id="name" required>
+        </div>
+
+        <div class="form-row">
+          <label>Product Category:</label>
+          <input type="text" id="category" required>
+        </div>
+
+        <div class="form-row">
+          <label>Price:</label>
+          <input type="number" id="price" required>
+        </div>
+
+        <div class="form-row">
+          <label>Desc:</label>
+          <input type="text" id="desc" required>
+        </div>
+
+        <div class="form-row">
+          <label>Photo:</label>
+          <input type="file" id="photo">
+        </div>
+
+        <div class="divider"></div>
+
+        <button class="submit-btn" type="submit">Update Product</button>
+      </form>
+
+    </main>
+
+  </div>
+
+  <script src="update.js"></script>
+
+</body>
+
+</html>
+

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fumart - Products</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Spline+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="top-header">
+    <h2 class="logo">Fumart <span>for seller</span></h2>
+  </header>
+
+  <div class="container">
+    
+    <aside class="sidebar">
+      <nav class="menu-section">
+        <a class="nav-item">Dashboard</a>
+        <a class="nav-item active">Products</a>
+        <a class="nav-item">Orders</a>
+        <a class="nav-item">Settings</a>
+      </nav>
+
+      <div class="bottom-section">
+        <a class="nav-item">Help</a>
+        <a class="nav-item">Feedback</a>
+      </div>
+    </aside>
+
+    <main class="content">
+      <div class="header">
+        <h1 class="page-title">Products</h1>
+        <button class="add-btn" onclick="window.location.href='product.html'">
+          + Add Product
+        </button>
+
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+    </main>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
